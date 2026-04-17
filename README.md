@@ -3,13 +3,6 @@
 Slides für meine Präsentationen.
 [**CC BY-SA 4.0**](./LICENSE.md) lizensiert.
 
-Dateien, deren Namen mit `-stripped` enden wurden durch einen Metadaten-Entferner gejagt.
-Dateien, deren Namen mit `-static` enden, haben eigentlich Animationen, die hier nicht berücksichtigt wurden.
-
-Manche der Präsentationen nutzen leider unfreie Schriftarten oder Dateiformate.
-
-- - -
-
 ## Mozilla Company Presentation
 
 ![Vorschaubild](./fi/bs/kl/company-presentation/preview.png)
@@ -42,4 +35,11 @@ Manche der Präsentationen nutzen leider unfreie Schriftarten oder Dateiformate.
 ![Vorschaubild](./fi/aus/html-semantik/preview.png)
 
 - [html-semantik.pdf](./fi/aus/html-semantik/html-semantik.pdf)
+
+- - -
+
+Dateien, deren Namen mit `-stripped` enden wurden durch einen Metadaten-Entferner gejagt.
+Dateien, deren Namen mit `-static` enden, haben eigentlich Animationen, die hier nicht berücksichtigt wurden.
+
+Manche der Präsentationen nutzen leider unfreie Schriftarten oder Dateiformate.
 
