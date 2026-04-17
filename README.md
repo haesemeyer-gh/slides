@@ -17,7 +17,7 @@ Slides für meine Präsentationen.
 - [db-relational-nichtrelational-static.pdf](./fi/aus/db-relational-nichtrelational/db-relational-nichtrelational-static.pdf)
 - [db-relational-nichtrelational-stripped.odp](./fi/aus/db-relational-nichtrelational/db-relational-nichtrelational-stripped.odp)
 
-## Async JS
+## Asynchrones JavaScript
 
 ![Vorschaubild](./fi/aus/async-js/preview.png)
 
