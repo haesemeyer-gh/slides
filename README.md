@@ -21,8 +21,8 @@ Manche der Präsentationen nutzen leider unfreie Schriftarten oder Dateiformate.
 
 ![Vorschaubild](./fi/aus/db-relational-nichtrelational/preview.png)
 
-- [db-relational-nichtrelational-static.pdf](./fi/aus/db-relational-nichtlrelational/db-relational-nichtrelational-static.pdf)
-- [db-relational-nichtrelational-stripped.odp](./fi/aus/db-relational-nichtlrelational/db-relational-nichtrelational-stripped.odp)
+- [db-relational-nichtrelational-static.pdf](./fi/aus/db-relational-nichtrelational/db-relational-nichtrelational-static.pdf)
+- [db-relational-nichtrelational-stripped.odp](./fi/aus/db-relational-nichtrelational/db-relational-nichtrelational-stripped.odp)
 
 ## Async JS
 
