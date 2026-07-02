@@ -10,6 +10,13 @@ Slides für meine Präsentationen.
 - [mozilla-static.pdf](./fi/bs/kl/company-presentation/mozilla-static.pdf)
 - [mozilla-stripped.pptx](./fi/bs/kl/company-presentation/mozilla-stripped.pptx)
 
+## Phishing
+
+![Vorschaubild](./fi/bs/mü/phishing/preview.png)
+
+- [phishing-static.pdf](./fi/bs/mü/phishing/phishing-static.pdf)
+- [phishing-stripped.pdf](./fi/bs/mü/phishing/phishing-stripped.pptx)
+
 ## Datenbanken: Relational / Nicht-Relational
 
 ![Vorschaubild](./fi/aus/db-relational-nichtrelational/preview.png)
